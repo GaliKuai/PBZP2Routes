@@ -1,0 +1,15 @@
+{
+  "costFactor": 0.8,
+  "retreatRootScale": 1.2,
+  "retreatDistance": 180.0,
+  "retreatStart": 0.32,
+  "retreatDuration": 0.58,
+  "bbFocusRadius": 1500.0,
+  "bbMaxSnapDistance": 800.0,
+  "bbSnapFocusRadius": 1500.0,
+  "bbSnapMaxRadius": 1500.0,
+  "bbSnapStart": 0.18,
+  "bbSnapDuration": 0.42,
+  "bbWarpStart": 0.182,
+  "bbWarpDuration": 0.418
+}
