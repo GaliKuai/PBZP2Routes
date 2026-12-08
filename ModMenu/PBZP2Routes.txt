@@ -1,0 +1,14 @@
+; PBZP2Routes settings. Save and restart the game to apply.
+costFactor=80
+retreatRootScale=1.2
+retreatDistance=1.8
+retreatStart=0.32
+retreatDuration=0.58
+bbFocusRadius=15
+bbMaxSnapDistance=8
+bbSnapFocusRadius=15
+bbSnapMaxRadius=15
+bbSnapStart=0.18
+bbSnapDuration=0.42
+bbWarpStart=0.182
+bbWarpDuration=0.418

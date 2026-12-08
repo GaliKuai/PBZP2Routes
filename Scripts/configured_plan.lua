@@ -51,6 +51,7 @@ function M.apply(base,settings)
 end
 function M.load(base,reader,log)
     local settings=Config.load(dir..'../config.json',reader,log)
+    dofile(dir..'mod_menu.lua').load(Config,settings,dir..'../../../../../../ProjectPBZ/Content/Paks/~mods/PBZP2Routes.txt',nil,log)
     return M.apply(base,settings)
 end
 return M
