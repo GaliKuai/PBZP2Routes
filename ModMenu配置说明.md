@@ -4,7 +4,7 @@
 
 **全部设置保存后必须完全退出并重启游戏生效。** 返回标题、读档、换图或重新打开设置页不会更新正在运行的MOD。菜单标题、每项帮助及修改提示均提醒重启；连续调整时提示每3秒最多出现一次。
 
-Mod Menu 1.3.0为独立前置，本组件不包含或替换其框架。游戏外UE MM负责安装/启用；旧EXE配置工具只编辑备用JSON，Mod Menu已保存的项目优先。
+Mod Menu为独立前置，最低保留兼容版本1.3.0，本分支新装前置固定官方最新版1.5.0。作者不允许转载框架，仓库引用官方来源，安装器接受已校验官方ZIP并自动补装；已有可用框架保留。游戏外UE MM负责安装/启用；旧EXE配置工具只编辑备用JSON，Mod Menu已保存的项目优先。
 
 ## 配置保存
 
@@ -18,7 +18,7 @@ Mod Menu 1.3.0为独立前置，本组件不包含或替换其框架。游戏外
 
 新菜单整包沿用原MOD本体及前置，仅新增启动配置接线与独立菜单。已有Mod Menu时，将整包按路径合并到游戏根目录；保留自己的`config.json`和已有`PBZP2Routes.txt`。UE MM可导入整包，更新前备份管理器库及游戏副本，避免旧配置被新装默认值覆盖。
 
-仓库中的旧`install.ps1`仍固定下载已发布的2.0.0原包；单独运行它不代表菜单组件已安装。手动从当前源码安装时，还需同步本仓库的`Scripts/config.lua`、`Scripts/mod_menu.lua`、`Scripts/configured_plan.lua`，并将`ModMenu/PBZP2Routes/main.js`放到`ProjectPBZ/Content/JavaScript/PBZModsMenu/Mods/PBZP2Routes/main.js`。首次迁移应保留玩家有效值生成文本；新装默认模板位于`ModMenu/PBZP2Routes.txt`，不要用模板覆盖已有设置。
+本分支 `install.ps1` 固定下载兼容版预发布包，部署本体及菜单入口，并在缺少前置时安装已校验官方 Mods Menu 1.5.0。请按 [AGENTS.md](AGENTS.md) 从 `feat/modmenu-config` 克隆并安装。首次从旧 JSON 迁移文本，升级保留已有 TXT，保存后完全重启生效。
 
 ## 开发验证
 

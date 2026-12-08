@@ -1,0 +1,136 @@
+{
+  "id": "PBZP2Routes",
+  "pluginSha256": "892287a0cd403589d2a157fc9e0d6b7298987793e3af5254494cc9c28aa0c824",
+  "fields": [
+    {
+      "key": "costFactor",
+      "default": 0.8,
+      "type": "number",
+      "scale": 100,
+      "offset": 0,
+      "invert": false,
+      "min": 0,
+      "max": 3
+    },
+    {
+      "key": "retreatRootScale",
+      "default": 1.2,
+      "type": "number",
+      "scale": 1,
+      "offset": 0,
+      "invert": false,
+      "min": 0,
+      "max": 3
+    },
+    {
+      "key": "retreatDistance",
+      "default": 180,
+      "type": "number",
+      "scale": 0.01,
+      "offset": 0,
+      "invert": false,
+      "min": 0,
+      "max": 3000
+    },
+    {
+      "key": "retreatStart",
+      "default": 0.32,
+      "type": "number",
+      "scale": 1,
+      "offset": 0,
+      "invert": false,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "key": "retreatDuration",
+      "default": 0.58,
+      "type": "number",
+      "scale": 1,
+      "offset": 0,
+      "invert": false,
+      "min": 0.01,
+      "max": 1.5
+    },
+    {
+      "key": "bbFocusRadius",
+      "default": 1500,
+      "type": "number",
+      "scale": 0.01,
+      "offset": 0,
+      "invert": false,
+      "min": 0,
+      "max": 10000
+    },
+    {
+      "key": "bbMaxSnapDistance",
+      "default": 800,
+      "type": "number",
+      "scale": 0.01,
+      "offset": 0,
+      "invert": false,
+      "min": 0,
+      "max": 10000
+    },
+    {
+      "key": "bbSnapFocusRadius",
+      "default": 1500,
+      "type": "number",
+      "scale": 0.01,
+      "offset": 0,
+      "invert": false,
+      "min": 0,
+      "max": 10000
+    },
+    {
+      "key": "bbSnapMaxRadius",
+      "default": 1500,
+      "type": "number",
+      "scale": 0.01,
+      "offset": 0,
+      "invert": false,
+      "min": 0,
+      "max": 10000
+    },
+    {
+      "key": "bbSnapStart",
+      "default": 0.18,
+      "type": "number",
+      "scale": 1,
+      "offset": 0,
+      "invert": false,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "key": "bbSnapDuration",
+      "default": 0.42,
+      "type": "number",
+      "scale": 1,
+      "offset": 0,
+      "invert": false,
+      "min": 0.01,
+      "max": 1.5
+    },
+    {
+      "key": "bbWarpStart",
+      "default": 0.182,
+      "type": "number",
+      "scale": 1,
+      "offset": 0,
+      "invert": false,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "key": "bbWarpDuration",
+      "default": 0.418,
+      "type": "number",
+      "scale": 1,
+      "offset": 0,
+      "invert": false,
+      "min": 0.01,
+      "max": 1.5
+    }
+  ]
+}

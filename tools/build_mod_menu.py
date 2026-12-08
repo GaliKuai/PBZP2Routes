@@ -1,5 +1,5 @@
 from pathlib import Path
-import argparse,json,sys
+import argparse,json,sys,hashlib
 p=argparse.ArgumentParser();p.add_argument('--runtime-path');a=p.parse_args()
 if a.runtime_path:sys.path.insert(0,a.runtime_path)
 from lupa.lua54 import LuaRuntime
@@ -48,7 +48,16 @@ if (typeof menu.register === "function") {
 exports.stop=function(){const active=globalThis.PBZModsMenu;if(active&&typeof active.unregister==='function')active.unregister(descriptor.id);};
 '''%(json.dumps(descriptor,ensure_ascii=False,indent=2),title,name)
     dest=repo/'ModMenu'/name;dest.mkdir(parents=True,exist_ok=True)
-    (dest/'main.js').write_text(js,encoding='utf-8')
+    # Canonical LF bytes match Git blobs and the release ZIP.
+    (dest/'main.js').write_text(js,encoding='utf-8',newline='\n')
+    fields=[]
+    for m in menu.fields.values():
+        r=cfg.schema[m.key]
+        f=dict(key=m.key,default=r[1],type='boolean' if r[2]=='boolean' else 'enum' if r[2]=='enum' else 'number',scale=m.scale or 1,offset=m.offset or 0,invert=bool(m.invert))
+        if f['type']=='enum':f['options']=r[3].split('|')
+        elif f['type']=='number':f.update(min=r[2],max=r[3])
+        fields.append(f)
+    (repo/'ModMenu/install-schema.json').write_text(json.dumps(dict(id=name,pluginSha256=hashlib.sha256(js.encode('utf-8')).hexdigest(),fields=fields),ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
     (repo/'ModMenu'/(name+'.txt')).write_text('; '+name+' settings. Save and restart the game to apply.\n'+'\n'.join(defaults)+'\n',encoding='utf-8')
 repo=Path(__file__).resolve().parents[1]
 name=lua.execute((repo/'Scripts/mod_menu.lua').read_text('utf-8')).id
